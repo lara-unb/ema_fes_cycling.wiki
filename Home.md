@@ -26,8 +26,11 @@ http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
 After this tutorial it might be necessary to create symbolic links of each folder ("ema_common_msgs", "ema_fes_cycling", "yostlabs_3space_imu") if you don't want to keep copies of these files on the actual "ROS folder" (catkin_ws). That's very handy because you can have both the "ROS folder" and a git folder, where you keep the repositories' versioning. To do that symbolic link for each folder, execute: (Supposing you created the ~/git/ folder in the first steps and ~/catkin_ws/ is your "ROS folder")
 
 `cd ~/catkin_ws/src`
+
 `ln -s ~/git/ema_common_msgs`
+
 `ln -s ~/git/ema_fes_cycling`
+
 `ln -s ~/git/yostlabs_3space_imu`
 
 A symbolic link is also known as an alias, it's the same as right clicking over a folder, "Make alias", and moving it to the desired path.
