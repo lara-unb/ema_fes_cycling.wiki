@@ -69,7 +69,7 @@ Now it's time to see how the computer identifies the stimulator and the dongle. 
 `ls /dev/`
 
 Do it once, connect the device, do it again and compare both lists. Do it for both the dongle and the stimulator. Probably the dongle will be on port "ttyACM0" and the stimulator on "ttyUSB0", so check the "ema_fes_cycling/config/imu.yaml" and "ema_fes_cycling/config/stimulator.yaml" files to see if those match. If not, change it accordingly.
-Another thing to check on "imu.yaml" is the test mode (## 1 Wireless streaming test ##) and the "wireless_id: {'pedal': 1}" where the number must match the IMU number for that dongle's table. In this case, IMU #1.
+Another thing to check on "imu.yaml" is the test mode (## 1 Wireless streaming test ##) and the "wireless_id: {'pedal': 1}" where the number must match the IMU number for that dongle's table. In this case, IMU #1. There must be no spaces before the beginning of each 'uncommented' line, this might cause some errors, so check for that as well.
 
 
 After that, you should be good to go! Open a terminal window and run:
