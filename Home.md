@@ -48,7 +48,7 @@ http://wiki.ros.org/ROS/Tutorials/CreatingPackage
 Only step 4 is necessary.
 
 A "Permission denied" error might happen after "catkin_make". It'll look something like this:
-   / home / <computer_name> / catkin_ws / build / ema_fes_cycling / setup_custom_pythonpath.sh: 5: exec: / home / <computer_name> / catkin_ws / src / ema_fes_cycling / cfg / Tutorials.cfg: Permission denied
+`/ home / <computer_name> / catkin_ws / build / ema_fes_cycling / setup_custom_pythonpath.sh: 5: exec: / home / <computer_name> / catkin_ws / src / ema_fes_cycling / cfg / Tutorials.cfg: Permission denied`
 
 
 To fix that, check the file permissions:
@@ -58,7 +58,7 @@ To fix that, check the file permissions:
 
 Then change it with:
 
-chmod +x ~/catkin_ws/src/ema_fes_cycling/cfg/Tutorials.cfg
+`chmod +x ~/catkin_ws/src/ema_fes_cycling/cfg/Tutorials.cfg`
 
 
 Don't forget to do that for every file that presented an error after "catkin_make". When that's done, come back to step 4 of that tutorial and execute it again. Hopefully all the errors are gone!
@@ -66,21 +66,20 @@ Don't forget to do that for every file that presented an error after "catkin_mak
 
 Now it's time to see how the computer identifies the stimulator and the dongle. For that go to the "dev" folder and check its content, that's where all the connected devices will show up. Use the following commands:
 
-cd /dev/
-ls
+`ls /dev/`
 
-Do the last command once, connect the device, do it again and compare both lists. Do it for both the dongle and the stimulator. Probably the dongle will be on port "ttyACM0" and the stimulator on "ttyUSB0", so check the "ema_fes_cycling/config/imu.yaml" and "ema_fes_cycling/config/stimulator.yaml" files to see if those match. If not, change it accordingly.
-Another thing to check on "imu.yaml" is the test mode (## 1 Wireless streaming test ##) and the "wireless_id: {'pedal': 1}" where the number must match the IMU number for that dongle's table.
+Do it once, connect the device, do it again and compare both lists. Do it for both the dongle and the stimulator. Probably the dongle will be on port "ttyACM0" and the stimulator on "ttyUSB0", so check the "ema_fes_cycling/config/imu.yaml" and "ema_fes_cycling/config/stimulator.yaml" files to see if those match. If not, change it accordingly.
+Another thing to check on "imu.yaml" is the test mode (## 1 Wireless streaming test ##) and the "wireless_id: {'pedal': 1}" where the number must match the IMU number for that dongle's table. In this case, IMU #1.
 
 
 After that, you should be good to go! Open a terminal window and run:
 
-roscore
+`roscore`
 
 
 On another terminal window, run:
 
-roslaunch ema_fes_cycling trike.launch 
+`roslaunch ema_fes_cycling trike.launch`
 
 
 And on another one run rqt to visualize plots and dynamic configure the variables.
