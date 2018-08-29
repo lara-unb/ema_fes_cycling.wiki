@@ -64,5 +64,21 @@ chmod +x ~/catkin_ws/src/ema_fes_cycling/cfg/Tutorials.cfg
 Don't forget to do that for every file that presented an error after "catkin_make". When that's done, come back to step 4 of that tutorial and execute it again. Hopefully all the errors are gone!
 
 
+Now it's time to see how the computer identifies the stimulator and the dongle. For that go to the "dev" folder and check its content, that's where all the connected devices will show up. Use the following commands:
+
+cd /dev/
+ls
+
+Do the last command once, connect the device, do it again and compare both lists. Do it for both the dongle and the stimulator. Probably the dongle will be on port "ttyACM0" and the stimulator on "ttyUSB0", so check the "ema_fes_cycling/config/imu.yaml" and "ema_fes_cycling/config/stimulator.yaml" files to see if those match. If not, change it accordingly.
+Another thing to check on "imu.yaml" is the test mode (## 1 Wireless streaming test ##) and the "wireless_id: {'pedal': 1}" where the number must match the IMU number for that dongle's table.
+
+
+
+
+
+
+
+roslaunch ema_fes_cycling trike.launch 
+
 Good to go???
 
