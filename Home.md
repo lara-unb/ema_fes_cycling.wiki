@@ -73,12 +73,15 @@ Do the last command once, connect the device, do it again and compare both lists
 Another thing to check on "imu.yaml" is the test mode (## 1 Wireless streaming test ##) and the "wireless_id: {'pedal': 1}" where the number must match the IMU number for that dongle's table.
 
 
+After that, you should be good to go! Open a terminal window and run:
+
+roscore
 
 
-
-
+On another terminal window, run:
 
 roslaunch ema_fes_cycling trike.launch 
 
-Good to go???
+
+And on another one run rqt to visualize plots and dynamic configure the variables.
 
