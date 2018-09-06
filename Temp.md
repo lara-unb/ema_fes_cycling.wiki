@@ -7,3 +7,7 @@ http://wiki.ros.org/roslaunch
 
 http://wiki.ros.org/roslaunch/XML
 
+* http://wiki.ros.org/roslaunch/XML/rosparam
+* 
+
+
