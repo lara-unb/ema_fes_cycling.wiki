@@ -11,3 +11,4 @@ http://wiki.ros.org/roslaunch/XML
 * 
 
 
+https://nootrix.com/diy-tutos/ros-namespaces/
