@@ -42,35 +42,20 @@ OBS: 3 opções no loop IMU - polling, streaming padrão ou streaming broadcast
 
 	56: sinal negativo do acelerometro, diferente sistema de coordenadas, IMU tem z negativo, ROS tem z positivo
 
-	65: streaming padrão
-   uma mensagem por imu
-   pra cada uma vê separadamente as mensagens
+	65: streaming padrão / uma mensagem por imu / pra cada uma vê separadamente as mensagens
 
-	74: única comunicação com dongle
-  idx: indexação dos bytes da mensagem
+	74: única comunicação com dongle / idx: indexação dos bytes da mensagem
 
-	105:  print type(streaming_data)
-  pode remover
+	105:  print type(streaming_data) / pode remover
 
-	109: botões
-   tuple - se além do estado dos botões for pedido algum outro dado (quat, gyro, accel) para a IMU, essas informações de botão serão enviadas como 'tuple'
-   else - quando é pedido só o botão
+	109: botões / tuple - se além do estado dos botões for pedido algum outro dado (quat, gyro, accel) para a IMU, essas informações de botão serão enviadas como 'tuple' / else - quando é pedido só o botão
 
-	120: broadcast
-  manda todas IMUs fazerem streaming
-  nao é tão usado atualmente
-  getStreamingBatch - manda dados de todas IMUs conectadas no dongle
+	120: broadcast / manda todas IMUs fazerem streaming / nao é tão usado atualmente / getStreamingBatch - manda dados de todas IMUs conectadas no dongle
 
-	156: ATENÇÃO! Pode ser um grande problema.
- try na linha 29 - tenta fazer tudo que ta nesse escopo, se der erro, vai pro except TypeError da 156
-   Indica algum erro de por algum motivo quando o dongle recebe uma msg ruim da IMU
-  usar roslog com erro - melhor
-  bom investigar
-  não deve ocorrer frequentemente
+	156: ATENÇÃO! Pode ser um grande problema. / try na linha 29 - tenta fazer tudo que ta nesse escopo, se der erro, vai pro except TypeError da 156 / Indica algum erro de por algum motivo quando o dongle recebe uma msg ruim da IMU
+  usar roslog com erro - melhor / bom investigar / não deve ocorrer frequentemente
   
-	165: if __name__ chamada da função main
-   try, except - exceção de tratamento de erro 
-   Ctrl+C no terminal interrompe normalmente (pass)
+	165: if __name__ chamada da função main / try, except - exceção de tratamento de erro / Ctrl+C no terminal interrompe normalmente (pass)
 
 
 OBS: nao rola dar rosrun so no nó da imu pq nao carrega o servidor de parametros, tem que ser sempre roslaunch.
