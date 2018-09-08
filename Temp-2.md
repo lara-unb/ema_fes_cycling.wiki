@@ -19,19 +19,12 @@ ROS Trike
 	12: inicialização do ROS node
 
 	15: imu_manager: 
-  objeto que tem funcoes e campos para gerenciar imu
-  permite comunicacao com imus
-  o objetivo do imu_node não é implementar nada de como lidar com imus. O imu_manager (classe IMU) é pra isso.
-  nao tem nada a ver com ROS
-  ta dentro de scripts > ema > modules > imu
-  será explicado mais a frente em imu.py
+  objeto que tem funcoes e campos para gerenciar imu / permite comunicacao com imus / o objetivo do imu_node não é implementar nada de como lidar com imus. O imu_manager (classe IMU) é pra isso. / nao tem nada a ver com ROS / ta dentro de scripts > ema > modules > imu  / será explicado mais a frente em imu.py
 
 IMPORTANTE: imu_manager = imu.IMU(rospy.get_param('/ema/imu'))
    get_param: da forma como está o trike.launch, na hora que o codigo puxa os parâmetros de configuração ele só passa os parametros de imu
 
-	19: faz lista dos topicos publicados
-  pra cada imu cria dois publishers (dados e botões)
-  criação do dicionario de publishers (a chave é o nome da imu, o valor é o objeto publisher)
+	19: faz lista dos topicos publicados / pra cada imu cria dois publishers (dados e botões) / criação do dicionario de publishers (a chave é o nome da imu, o valor é o objeto publisher)
 
 	24: taxa de atualização do loop, taxa de amostragem constante, mantem o loop com taxa fixa no ROS ( linha 160 - sleep variável, deveria dar um tempo extra depois de executar o loop )
 
