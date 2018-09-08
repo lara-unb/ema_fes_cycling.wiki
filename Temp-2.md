@@ -30,8 +30,8 @@ IMPORTANTE: imu_manager = imu.IMU(rospy.get_param('/ema/imu'))
    get_param: da forma como está o trike.launch, na hora que o codigo puxa os parâmetros de configuração ele só passa os parametros de imu
 
 	19: faz lista dos topicos publicados
-   pra cada imu cria dois publishers (dados e botões)
-   criacao do dicionario de publishers (a chave é o nome da imu, o valor é o objeto publisher)
+ - pra cada imu cria dois publishers (dados e botões)
+ - criacao do dicionario de publishers (a chave é o nome da imu, o valor é o objeto publisher)
 
 	24: taxa de atualização do loop, taxa de amostragem constante, mantem o loop com taxa fixa no ROS ( linha 160 - sleep variável, deveria dar um tempo extra depois de executar o loop )
 
