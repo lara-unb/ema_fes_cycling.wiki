@@ -11,7 +11,8 @@ There are a few steps to get set this up:
 
 The sample script below assumes we have a list of scripts we want to run and keep alive. Using the `Popen` module from Python, we start new processes for each script and check every 100 ms if each one of them is still running... If not, we open a new process from the same script source
 
-```from subprocess import Popen, PIPE
+```
+from subprocess import Popen, PIPE
 import time
  
 running_procs = [
@@ -34,7 +35,8 @@ while running_procs:
     # Here, `proc` has finished with return code `retcode`
     if retcode != 0:
         """Error handling."""
-    handle_results(proc.stdout)```
+    handle_results(proc.stdout)
+```
 
 ## Include an entry in `fstab` so that the USB flash drive is mounted at a specific path
 ## Set up `udev` rules so hardware is mounted at a specific path
