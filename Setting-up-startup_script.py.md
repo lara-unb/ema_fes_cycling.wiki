@@ -8,6 +8,36 @@ There are a few steps to get set this up:
 4. Configure `crontab` to run your script on startup
 
 ## Create your custom `startup_script.py`
+
+The sample script below assumes we have a list of scripts we want to run and keep alive. Using the `Popen` module from Python, we start new processes for each script and check every 100 ms if each one of them is still running... If not, we open a new process from the same script source
+
+<code>
+from subprocess import Popen, PIPE
+import time
+ 
+running_procs = [
+    Popen(['python','/media/EMA_TRIKE/ema_trike_mp/main.py'], stdin=PIPE, stdout=PIPE, stderr=PIPE)
+]
+
+print 'ema_trike running' 
+ 
+while running_procs:
+    for proc in running_procs:
+        retcode = proc.poll()
+        if retcode is not None: # Process finished.
+            print 'ema_trike stopped. restarting...'
+            running_procs.remove(proc)
+            running_procs.append(Popen(['python','/media/EMA_TRIKE/ema_trike_mp/main.py'], stdin=PIPE, stdout=PIPE, stderr=PIPE))
+    else: # No process is done, wait a bit and check again.
+        time.sleep(.1)
+        continue
+ 
+    # Here, `proc` has finished with return code `retcode`
+    if retcode != 0:
+        """Error handling."""
+    handle_results(proc.stdout)
+</code>
+
 ## Include an entry in `fstab` so that the USB flash drive is mounted at a specific path
 ## Set up `udev` rules so hardware is mounted at a specific path
 ## Configure `crontab` to run your script on startup
