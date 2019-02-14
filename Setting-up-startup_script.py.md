@@ -66,7 +66,7 @@ What that line is saying is that we want to run the command `python /home/pi/sta
 
 ## Set up `udev` rules so hardware is mounted at a specific path
 
-Similar to fstab, `udev` rules allow us to tell Linux how to deal with specific devices plugged in the USB port. This step isn't absolutely required, but will be helpful if you need to communicate with devices in your script and want them to be reliably mounted to the same path. For EMA Trike I created the following `ema.rules` file, which I keep in the home folder (`/home/pi`):
+Similar to fstab, [`udev`](http://weininger.net/how-to-write-udev-rules-for-usb-devices.html) rules allow us to tell Linux how to deal with specific devices plugged in the USB port. This step isn't absolutely required, but will be helpful if you need to communicate with devices in your script and want them to be reliably mounted to the same path. For EMA Trike I created the following `ema.rules` file, which I keep in the home folder (`/home/pi`):
 
 ```
 # IMU devices get mounted to /dev/imu
@@ -82,4 +82,4 @@ SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{seria
 SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", ATTRS{idProduct}=="0042", ATTRS{serial}=="8533433303235161B0E1", SYMLINK+="ui"
 ```
 
-What that file does is associate multiple codes that identify a device with a specific path. To figure out what these identifiers (idVendor/idProduct/serial) are for a specific device, run the command `lsusb` or `dmesg | tail` in the terminal right after plugging it in a USB port.
+What that file does is associate multiple codes that identify a device with a specific path. To figure out what these identifiers (`idVendor`/`idProduct`/`serial`) are for a specific device, run the command `lsusb` or `dmesg | tail` in the terminal right after plugging it in a USB port.
