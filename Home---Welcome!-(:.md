@@ -1,5 +1,3 @@
-### Welcome! (: 
-
 This wiki document was written by Lucas De Macêdo Pinheiro and Tiago Rodrigues Pereira as a record and as a way of explaining what goes behind the EMA Trike system. 
 
 EMA Trike is one of the major divisions of [Project EMA - Empowering Mobility and Autonomy](http://projectema.com/). In this project we develop technology to enhance rehabilitation of people with motor disabilities. Our current work focuses on the use of electrical stimulation to people with diseases that affect the nervous system. In particular, the EMA Trike division applies this technology to an adapted trike in order to enable people with complete paraplegia to cycle using their own legs.
