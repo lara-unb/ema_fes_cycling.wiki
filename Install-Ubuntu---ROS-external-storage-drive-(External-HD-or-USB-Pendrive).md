@@ -34,6 +34,6 @@ Follow the next steps:
 
 # Step 3: Install ROS:
 
-Go to the page [1.Installing on PC](/wiki/1.-Installing-on-PC) in this wiki and follow to tutorial from **Step 2**.
+Go to the page [1.Installing on PC](lara-unb/ema_fes_cycling/wiki/1.-Installing-on-PC) in this wiki and follow to tutorial from **Step 2**.
 
 
