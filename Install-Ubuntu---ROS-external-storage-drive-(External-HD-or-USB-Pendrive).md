@@ -29,11 +29,11 @@ Follow the next steps:
   * If you cant find any USB storage option search on google how to change your BIOS configuration to have the option USB-awake enabled and UEFI BOOT with Legacy enabled. 
 * After Ubuntu Installer start choose the option to Install Ubuntu.
 * Use the following tutorial, [Tutorial link](https://askubuntu.com/questions/343268/how-to-use-manual-partitioning-during-installation), to manual partitioning Ubuntu during installation. See the next important information:
-  * In **step 3** change your `Device for Boot loader installation` to be your External Storage Device (really important)
-  * If you have a big external storage device (128GB or more) and want to make an extra partition to be like an USB pendrive (that could be seeing in Windows and Ubuntu) make your `/home` half the space left. After the install you make the left space as an NTFS partition (using GParted or using Computer Management on Windows - _Search Google how to do it_) 
+  * In **Step 3** change your `Device for Boot loader installation` to be your External Storage Device (really important)
+  * If you have a big external storage device (128GB or more) and want to make an extra partition to be like an USB pendrive (that could be seeing in Windows and Ubuntu) make your `/home` in **Step 6** half the space left. After the install you make the left space as an NTFS partition (using GParted or using Computer Management on Windows - _Search Google how to do it_) 
 
 # Step 3: Install ROS:
 
-Follow 
+Go to the page 1.Installing on PC in this wiki and follow to tutorial from **Step 2**.
 
 
