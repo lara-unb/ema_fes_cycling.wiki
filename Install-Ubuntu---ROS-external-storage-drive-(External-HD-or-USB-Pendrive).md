@@ -3,15 +3,15 @@ This tutorial was made when you need a portable Ubuntu system with ROS running i
 Before following any steps in this tutorial first you need to have the following items:
 * Computer/Notebook with at least 2 USB ports.
 * USB Pendrive (8GB or more) - Used to put the Ubuntu Installer
-* External storage Device - Recommended USB3.0 or 3.1 connection interface:
-** USB Pendrive (64GB or more)
-** External HD (500GB or more)
-** Recommended option: External SSD (128GB or more) - You can buy an SATA SSD and external USB adaptor (3.0+)
+* External storage Device - **Recommended USB3.0 or 3.1 connection interface**:
+  * USB Pendrive (64GB or more)
+  * External HD (500GB or more)
+  * **Recommended option:** External SSD (128GB or more) - You can buy an SATA SSD and external USB adaptor (3.0+)
 
 ## Step 1: Create a bootable USB installer stick 
 
 First you need to download Ubuntu Desktop Image using the links below (source Ubuntu.com):
-* (Recommended) Version 64Bit 18.04.4 LTS: [Link from Ubuntu.com](http://releases.ubuntu.com/18.04.4/ubuntu-18.04.4-desktop-amd64.iso)
+* **(Recommended)** Version 64Bit 18.04.4 LTS: [Link from Ubuntu.com](http://releases.ubuntu.com/18.04.4/ubuntu-18.04.4-desktop-amd64.iso)
 * Version 64Bit 16.04.6 LTS: [Link from Ubuntu.com](http://releases.ubuntu.com/16.04.6/ubuntu-16.04.6-desktop-amd64.iso)
 
 After download the image follow the tutorial below to burn the image on a USB stick:
