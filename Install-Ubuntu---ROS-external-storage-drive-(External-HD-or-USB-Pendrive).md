@@ -26,8 +26,10 @@ Follow the next steps:
 * Connect both Pendrive USB with the installer and the external storage device. 
 * Restart your computer and press the designated buttons to open BOOT setup.
 * Choose the USB storage (Pendrive) in the boot menu as your boot option.
-** If you cant find any USB storage option search on google how to change your BIOS configuration to have the option USB-awake enabled and UEFI BOOT with Legacy enabled. 
+  * If you cant find any USB storage option search on google how to change your BIOS configuration to have the option USB-awake enabled and UEFI BOOT with Legacy enabled. 
 * After Ubuntu Installer start choose the option to Install Ubuntu.
 * Use the following tutorial, [Tutorial link](https://askubuntu.com/questions/343268/how-to-use-manual-partitioning-during-installation), to manual partitioning Ubuntu during installation. See the next important information:
-** In step 3 change your `Device for Boot loader installation` to be your External Storage Device (really important)
+  * In step 3 change your `Device for Boot loader installation` to be your External Storage Device (really important)
+
+
 
